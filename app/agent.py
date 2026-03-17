@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 from pydantic import Field
 
-from agent_framework import Agent, FunctionInvocationContext, tool
+from agent_framework import Agent, tool
 from agent_framework.azure import AzureOpenAIResponsesClient
 from azure.identity import DefaultAzureCredential
 
@@ -59,7 +59,7 @@ def search_documents(
     jurisdiction: Annotated[str, Field(description="Filter by Jurisdiction (e.g., 'Federal', 'California'). Omit if not specified.")] = "",
     date_from: Annotated[str, Field(description="Start date filter (YYYY-MM-DD). Omit if not specified.")] = "",
     date_to: Annotated[str, Field(description="End date filter (YYYY-MM-DD). Omit if not specified.")] = "",
-    ctx: FunctionInvocationContext | None = None,
+    **kwargs: Any,
 ) -> str:
     """Search the document corpus using hybrid search (semantic + keyword + vector).
     Optionally filter by metadata: Area, Type, Jurisdiction, date range."""
@@ -89,13 +89,11 @@ def search_documents(
         }.items() if v is not None
     }
 
-    # Capture results via injected context so the caller can access them
-    if ctx is not None:
-        ctx.kwargs["_filters_applied"] = filters_applied
+    # Capture results via runtime kwargs so the caller can access them
+    kwargs["_filters_applied"] = filters_applied
 
     if not hits:
-        if ctx is not None:
-            ctx.kwargs["_citations"] = []
+        kwargs["_citations"] = []
         return json.dumps({"results": [], "message": "No documents matched the query and filters."})
 
     context_blocks = []
@@ -113,8 +111,7 @@ def search_documents(
         }
         context_blocks.append(block)
 
-    if ctx is not None:
-        ctx.kwargs["_citations"] = context_blocks
+    kwargs["_citations"] = context_blocks
 
     return json.dumps({"results": context_blocks}, default=str)
 
