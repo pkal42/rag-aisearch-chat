@@ -1,0 +1,15 @@
+# ── Microsoft Agent Framework (Azure AI Foundry integration) ──
+agent-framework-azure-ai>=0.1.0a1
+azure-identity>=1.16.0
+
+# ── Azure AI Search (indexing pipeline) ──
+azure-search-documents>=11.6.0
+
+# ── Azure Storage ──
+azure-data-tables>=12.5.0
+azure-storage-blob>=12.20.0
+
+# ── App ──
+streamlit>=1.35.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0

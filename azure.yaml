@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+name: rag-aisearch-chat
+metadata:
+  template: rag-aisearch-chat
+
+services:
+  function-app:
+    project: ./function_app
+    language: python
+    host: function
