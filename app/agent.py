@@ -36,8 +36,9 @@ the appropriate filter parameters. Examples:
 - "safety regulations" → area="Safety", doc_type="Regulation", query="safety regulations"
 
 CITATION RULES (MANDATORY):
-1. Place each citation marker IMMEDIATELY after the specific claim it supports — NOT at the
-   end of the sentence or paragraph. Each fact gets its own citation right where it appears.
+1. Every factual claim MUST have an inline citation marker placed IMMEDIATELY after the
+   specific claim it supports — NOT at the end of the sentence or paragraph. Each fact
+   gets its own citation right where it appears.
 2. Each citation number maps to a specific search result (document chunk).
 3. When citing, QUOTE the exact words from the source — do not paraphrase.
 4. NEVER group multiple citations together like [1][2][3]. Spread them across the answer,

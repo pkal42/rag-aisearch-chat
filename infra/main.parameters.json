@@ -15,7 +15,7 @@
             "value": "gpt-4.1-mini"
         },
         "principalId": {
-            "value": "${AZURE_PRINCIPAL_ID}"
+            "value": ""
         }
     }
 }

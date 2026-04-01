@@ -1,4 +1,4 @@
-// Storage account for Blob (HTML) + Table (metadata)
+// Storage account for Blob (multi-format documents) + Table (metadata)
 param baseName string
 param location string
 
@@ -20,7 +20,7 @@ resource blobService 'Microsoft.Storage/storageAccounts/blobServices@2023-01-01'
   name: 'default'
 }
 
-resource htmlContainer 'Microsoft.Storage/storageAccounts/blobServices/containers@2023-01-01' = {
+resource documentsContainer 'Microsoft.Storage/storageAccounts/blobServices/containers@2023-01-01' = {
   parent: blobService
   name: 'documents'
   properties: {

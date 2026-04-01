@@ -18,8 +18,8 @@ param embeddingDeploymentName string = 'text-embedding-3-large'
 @description('Chat model deployment name')
 param chatDeploymentName string = 'gpt-4.1-mini'
 
-@description('Principal ID of the deploying user or service principal (for RBAC)')
-param principalId string
+@description('Principal ID of the deploying user or service principal (for RBAC). Leave empty to skip user role assignments.')
+param principalId string = ''
 
 @description('Principal type: User for interactive login, ServicePrincipal for CI/CD')
 param principalType string = 'User'
@@ -99,7 +99,8 @@ module searchRoles 'modules/search-roles.bicep' = {
 }
 
 // ── User / deployer RBAC (Storage + Search + AI Services) ──
-module userRoles 'modules/user-roles.bicep' = {
+// Only deployed when principalId is provided (set AZURE_PRINCIPAL_ID via `azd env set AZURE_PRINCIPAL_ID <your-object-id>`)
+module userRoles 'modules/user-roles.bicep' = if (!empty(principalId)) {
   name: 'userRoles'
   scope: rg
   params: {
