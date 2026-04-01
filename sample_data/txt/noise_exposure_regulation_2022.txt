@@ -1,0 +1,79 @@
+Occupational Noise Exposure Regulation — Federal 2022
+
+1. Purpose and Scope
+
+This regulation establishes permissible noise exposure limits and hearing conservation
+requirements for all employees exposed to occupational noise in general industry and
+construction settings. It implements the requirements of OSHA 29 CFR 1910.95 (Occupational
+Noise Exposure) and 29 CFR 1926.52 (Occupational Noise Exposure in Construction). All
+employers whose employees are exposed to noise levels at or above an 8-hour time-weighted
+average (TWA) of 85 decibels measured on the A-weighted scale (dBA) must implement the
+provisions of this regulation.
+
+2. Permissible Exposure Limits
+
+The permissible exposure limit (PEL) for occupational noise exposure is 90 dBA as an
+8-hour TWA. Exposure to impulsive or impact noise must not exceed 140 dB peak sound
+pressure level. When employees are exposed to noise levels exceeding the PEL, employers
+must implement feasible engineering or administrative controls to reduce exposure. If such
+controls fail to reduce exposures to within permissible levels, personal hearing protection
+devices must be provided and used.
+
+The action level for noise exposure is 85 dBA as an 8-hour TWA. When employee exposures
+equal or exceed the action level, the employer must implement a Hearing Conservation
+Program (HCP) that includes noise monitoring, audiometric testing, hearing protector
+selection, employee training, and recordkeeping.
+
+3. Noise Monitoring
+
+Employers must conduct initial noise monitoring to identify employees who may be exposed
+at or above the action level. Monitoring must be repeated whenever changes in production
+processes, equipment, or controls increase noise exposures to the extent that additional
+employees may be exposed at or above the action level, or the attenuation provided by
+hearing protectors may be inadequate. All monitoring instruments must be calibrated before
+and after each use according to manufacturer specifications. Employees must be notified of
+monitoring results within 15 working days.
+
+4. Audiometric Testing
+
+A baseline audiogram must be obtained within 6 months of an employee's first exposure at
+or above the action level (within 12 months if a mobile testing unit is used). Annual
+audiograms must be obtained for each employee exposed at or above the action level and
+compared to the baseline audiogram to determine if a Standard Threshold Shift (STS) has
+occurred. An STS is defined as a change in hearing threshold relative to the baseline
+audiogram of an average of 10 dB or more at 2000, 3000, and 4000 Hz in either ear.
+
+When an STS is identified, the employee must be notified in writing within 21 days. The
+employer must ensure the employee is refitted or retrained in the use of hearing
+protectors and referred for a clinical audiological evaluation if necessary. Audiometric
+testing must be performed by a licensed or certified audiologist, otolaryngologist, or
+other qualified technician under the supervision of an audiologist or physician.
+
+5. Hearing Protection Devices
+
+Employers must provide hearing protectors at no cost to all employees exposed at or above
+the action level. Hearing protectors must attenuate noise exposure to at least 90 dBA TWA,
+and to 85 dBA TWA for employees who have experienced an STS. The employer must evaluate
+the adequacy of hearing protector attenuation using one of the methods described in
+Appendix B of 29 CFR 1910.95 (NIOSH method, OSHA method, or NRR calculation).
+
+Employees must be given the opportunity to select from at least two types of hearing
+protectors, including both plug-type and muff-type devices. Protectors must be replaced
+as necessary due to wear, damage, or loss of attenuation effectiveness.
+
+6. Training Requirements
+
+Training must be provided annually to all employees exposed at or above the action level.
+Training must cover the effects of noise on hearing, the purpose and proper use of hearing
+protectors (including fitting, care, and replacement), and the purpose and procedures of
+audiometric testing. Training content must be updated to reflect changes in PPE, work
+processes, or regulations.
+
+7. Recordkeeping
+
+Noise exposure measurement records must be retained for 2 years. Audiometric test records
+must be retained for the duration of employment of the affected employee. Records must
+include the name and job classification of the employee, the date of the audiogram,
+the examiner's name, the date of the last acoustic or exhaustive calibration of the
+audiometer, employee's most recent noise exposure assessment, and the background sound
+pressure levels in the audiometric test room.

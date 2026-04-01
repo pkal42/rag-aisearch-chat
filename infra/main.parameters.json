@@ -13,6 +13,9 @@
         },
         "chatDeploymentName": {
             "value": "gpt-4.1-mini"
+        },
+        "principalId": {
+            "value": ""
         }
     }
 }

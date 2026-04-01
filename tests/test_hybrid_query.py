@@ -44,7 +44,7 @@ class TestAcceptanceCriteria(unittest.TestCase):
         self.assertEqual(last_result.failed_item_count, 0)
 
     def test_02_documents_indexed_with_chunks(self):
-        """HTML documents are indexed and produce multiple chunks."""
+        """Documents are indexed and produce multiple chunks."""
         results = list(self.search_client.search(
             search_text="*",
             select=["chunk_id", "parent_id"],

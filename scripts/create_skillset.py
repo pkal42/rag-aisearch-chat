@@ -109,7 +109,7 @@ def create_skillset() -> None:
 
     skillset = SearchIndexerSkillset(
         name=SKILLSET_NAME,
-        description="Chunk, embed, and enrich HTML documents with metadata",
+        description="Chunk, embed, and enrich documents with metadata",
         skills=[split_skill, embedding_skill, metadata_skill],
         index_projection=index_projections,
     )

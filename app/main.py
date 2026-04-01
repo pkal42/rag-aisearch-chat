@@ -1,4 +1,4 @@
-"""Streamlit chat app — RAG over HTML documents with structured metadata filters."""
+"""Streamlit chat app — RAG over documents (HTML, PDF, DOCX, TXT, MD) with structured metadata filters."""
 
 import sys
 from pathlib import Path
@@ -11,9 +11,9 @@ import streamlit as st
 from agent import RAGAgent
 
 
-st.set_page_config(page_title="RAG HTML Search", page_icon="🔍", layout="wide")
+st.set_page_config(page_title="RAG Document Search", page_icon="🔍", layout="wide")
 st.title("🔍 RAG Document Search")
-st.caption("Ask questions over indexed HTML documents with automatic metadata filtering")
+st.caption("Ask questions over indexed documents (HTML, PDF, DOCX, TXT, MD) with automatic metadata filtering")
 
 # ── Sidebar: facet info ──
 with st.sidebar:
@@ -21,16 +21,18 @@ with st.sidebar:
     st.markdown("""
     The agent **automatically extracts** filters from your query.
 
-    **Area**: Safety, Environment
-    **Type**: Regulation, Guideline, Training
-    **Jurisdiction**: Federal, California
+    **Area**: Safety, Environment, Health
+    **Type**: Regulation, Guideline, Training, Manual, Policy, Standard, Report, Procedure, Checklist
+    **Jurisdiction**: Federal, California, Texas, Oregon
     **Date range**: e.g. "from 2023", "before 2024"
 
     *Example queries:*
-    - "What are the hazmat storage requirements?"
-    - "Show me California environmental guidelines"
-    - "Safety regulations from 2023"
-    - "OSHA training requirements for PPE"
+    - "Compare hazmat storage regulations from 2023 to 2025"
+    - "What California compliance requirements changed between 2021 and 2024?"
+    - "What water quality guidelines exist across Oregon and California?"
+    - "What ergonomic and noise exposure standards protect workers?"
+    - "Summarize all federal safety procedures and inspection checklists"
+    - "What safety documents were published after 2024 at the federal level?"
     """)
 
 # ── Session state ──
