@@ -1,4 +1,4 @@
-"""Upload sample HTML blobs and metadata to Azure Storage."""
+"""Upload sample document blobs (HTML, PDF, DOCX, TXT, MD) and metadata to Azure Storage."""
 
 import json
 import sys
@@ -29,12 +29,22 @@ def upload_blobs() -> None:
     except Exception:
         print(f"  Container '{config.BLOB_CONTAINER_NAME}' already exists")
 
-    html_dir = SAMPLE_DIR / "html"
-    for html_file in html_dir.glob("*.html"):
-        blob_client = container.get_blob_client(html_file.name)
-        with open(html_file, "rb") as f:
-            blob_client.upload_blob(f, overwrite=True, content_settings=None)
-        print(f"  Uploaded blob: {html_file.name}")
+    format_dirs = {
+        "html": "*.html",
+        "pdf": "*.pdf",
+        "docx": "*.docx",
+        "txt": "*.txt",
+        "md": "*.md",
+    }
+    for subdir, pattern in format_dirs.items():
+        dir_path = SAMPLE_DIR / subdir
+        if not dir_path.exists():
+            continue
+        for file_path in dir_path.glob(pattern):
+            blob_client = container.get_blob_client(file_path.name)
+            with open(file_path, "rb") as f:
+                blob_client.upload_blob(f, overwrite=True, content_settings=None)
+            print(f"  Uploaded blob: {file_path.name}")
 
 
 def upload_metadata() -> None:

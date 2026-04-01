@@ -117,7 +117,7 @@
             {
               "type": "Microsoft.Storage/storageAccounts/blobServices/containers",
               "apiVersion": "2023-01-01",
-              "name": "[format('{0}/{1}/{2}', format('{0}stg', replace(parameters('baseName'), '-', '')), 'default', 'html-documents')]",
+              "name": "[format('{0}/{1}/{2}', format('{0}stg', replace(parameters('baseName'), '-', '')), 'default', 'documents')]",
               "properties": {
                 "publicAccess": "None"
               },

@@ -30,5 +30,101 @@
         "Type": "Manual",
         "DateModified": "2023-06-01T00:00:00Z",
         "Jurisdiction": "Federal"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "fire_prevention_policy_tx_2024.html",
+        "Area": "Safety",
+        "Type": "Policy",
+        "DateModified": "2024-03-01T00:00:00Z",
+        "Jurisdiction": "Texas"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "electrical_safety_standard_2023.html",
+        "Area": "Safety",
+        "Type": "Standard",
+        "DateModified": "2023-09-01T00:00:00Z",
+        "Jurisdiction": "Federal"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "hazmat_storage_update_2025.pdf",
+        "Area": "Safety",
+        "Type": "Regulation",
+        "DateModified": "2025-03-15T00:00:00Z",
+        "Jurisdiction": "Federal"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "environmental_water_quality_ca_2022.pdf",
+        "Area": "Environment",
+        "Type": "Report",
+        "DateModified": "2022-09-01T00:00:00Z",
+        "Jurisdiction": "California"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "safety_inspection_procedures_2024.pdf",
+        "Area": "Safety",
+        "Type": "Procedure",
+        "DateModified": "2024-06-01T00:00:00Z",
+        "Jurisdiction": "Federal"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "workplace_ergonomics_osha_2025.docx",
+        "Area": "Safety",
+        "Type": "Guideline",
+        "DateModified": "2025-01-15T00:00:00Z",
+        "Jurisdiction": "Federal"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "environmental_compliance_ca_2021.docx",
+        "Area": "Environment",
+        "Type": "Regulation",
+        "DateModified": "2021-06-01T00:00:00Z",
+        "Jurisdiction": "California"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "fire_safety_inspection_tx_2022.docx",
+        "Area": "Safety",
+        "Type": "Checklist",
+        "DateModified": "2022-09-01T00:00:00Z",
+        "Jurisdiction": "Texas"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "noise_exposure_regulation_2022.txt",
+        "Area": "Health",
+        "Type": "Regulation",
+        "DateModified": "2022-08-01T00:00:00Z",
+        "Jurisdiction": "Federal"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "emergency_response_plan_2024.txt",
+        "Area": "Safety",
+        "Type": "Procedure",
+        "DateModified": "2024-02-01T00:00:00Z",
+        "Jurisdiction": "Federal"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "water_quality_guidelines_or_2023.md",
+        "Area": "Environment",
+        "Type": "Guideline",
+        "DateModified": "2023-04-15T00:00:00Z",
+        "Jurisdiction": "Oregon"
+    },
+    {
+        "PartitionKey": "documents",
+        "RowKey": "construction_safety_training_ca_2024.md",
+        "Area": "Safety",
+        "Type": "Training",
+        "DateModified": "2024-03-01T00:00:00Z",
+        "Jurisdiction": "California"
     }
 ]

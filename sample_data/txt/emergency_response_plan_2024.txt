@@ -1,0 +1,89 @@
+Industrial Facility Emergency Response Plan — Federal 2024
+
+1. Introduction and Authority
+
+This Emergency Response Plan (ERP) establishes the framework for responding to emergencies
+at industrial facilities subject to federal regulation under OSHA 29 CFR 1910.38 (Emergency
+Action Plans) and 29 CFR 1910.120 (Hazardous Waste Operations and Emergency Response —
+HAZWOPER). It also addresses requirements of the Environmental Protection Agency (EPA)
+under 40 CFR Part 68 (Chemical Accident Prevention Provisions — Risk Management Program).
+This plan is effective January 1, 2024, and supersedes all prior versions.
+
+2. Emergency Classification Levels
+
+Emergencies are classified into three levels based on severity, scope, and resource
+requirements:
+
+Level 1 — Incidental Release: A release of a hazardous substance that can be absorbed,
+neutralized, or otherwise controlled at the time of release by employees in the immediate
+area. Does not require evacuation beyond the immediate work area. First aid-trained
+employees may administer initial care. The Shift Supervisor must be notified within 5
+minutes of the incident.
+
+Level 2 — Limited Emergency: A release or situation that requires response by the
+facility's trained emergency response team. May require partial building evacuation.
+Examples include small fires, moderate chemical spills affecting more than one work area,
+and medical emergencies requiring emergency medical services (EMS). The Facility Emergency
+Coordinator must be notified within 10 minutes, and the Incident Command System (ICS)
+must be activated.
+
+Level 3 — Major Emergency: A catastrophic release, explosion, major structural failure,
+or natural disaster that threatens life safety beyond the facility boundary or requires
+external emergency response resources. Full facility evacuation is required. External
+agencies including the local fire department, HAZMAT team, and emergency management office
+must be notified immediately. A Unified Command structure must be established when multiple
+agencies respond.
+
+3. Incident Command System
+
+All emergency responses must be managed using the National Incident Management System
+(NIMS) Incident Command System (ICS). The Facility Emergency Coordinator serves as the
+initial Incident Commander (IC) until relieved by a higher authority or a more qualified
+person. The IC is responsible for establishing the command post, assigning ICS positions
+(Operations, Planning, Logistics, Finance/Administration), and managing all aspects of
+the response until the emergency is terminated.
+
+4. Evacuation Procedures
+
+Evacuation routes are posted on every floor of every building and reviewed during annual
+drills. When the evacuation alarm sounds, all personnel must immediately cease work,
+secure hazardous processes if safe to do so within 30 seconds, and proceed to the nearest
+exit. Elevators must not be used during evacuations. Floor wardens are responsible for
+sweeping their assigned areas and reporting to the assembly point within 10 minutes of
+alarm activation.
+
+Personnel accountability must be conducted at each assembly point using department rosters
+or electronic badge tracking systems. Any missing persons must be reported immediately to
+the Incident Commander. Re-entry into evacuated areas is prohibited until the Incident
+Commander declares the area safe and issues an all-clear notification.
+
+5. Chemical Spill Response
+
+For hazardous chemical spills, trained responders must don appropriate Level B or Level C
+PPE as determined by the chemical identity and concentration. Spill containment must begin
+immediately using absorbent materials, berms, or portable dikes to prevent the material
+from reaching floor drains, waterways, or leaving the facility boundary. All spills of
+reportable quantities must be reported to the National Response Center (NRC) at
+1-800-424-8802 within 15 minutes.
+
+Decontamination corridors must be established before responders enter the contaminated
+area. Responders exiting the hot zone must pass through the decontamination corridor and
+have their PPE properly removed and contained. Medical monitoring of responders must be
+conducted before and after entry into hazardous atmospheres.
+
+6. Medical Emergency Response
+
+Each facility must maintain at least two personnel per shift certified in First Aid/CPR/AED
+through an accredited training organization (American Heart Association, American Red Cross,
+or equivalent). Automated External Defibrillators (AEDs) must be placed within a 3-minute
+walk of any occupied area. AEDs must be inspected monthly and maintained per manufacturer
+specifications.
+
+7. Post-Incident Review
+
+A formal post-incident review must be conducted within 72 hours of any Level 2 or Level 3
+emergency. The review team must include the Incident Commander, affected department managers,
+the Safety Officer, and worker representatives. The review must document the timeline of
+events, actions taken, resource utilization, communication effectiveness, and identify
+corrective actions. All corrective actions must be tracked to completion and incorporated
+into future plan revisions.
